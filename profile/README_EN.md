@@ -25,12 +25,17 @@ Adhering to the development philosophy of *Simplicity & Practicality, Continuous
 📧 Email: scriptforge@outlook.com
 💬 QQ: 3974142081
 
-📺 Bilibili: Scriptforge 脚本锻造
-🌐 Personal Website: scriptforge666.github.io
+📺 Bilibili: Scriptforge
+🌐 Personal Website: script-forge.top
 
 ## Core Projects
 Below are our open-source projects under long-term maintenance and iteration.
 Star, Fork and Contributions are highly welcomed 🌟
+
+- **SFL**([Repository](https://github.com/ScriptForge6/SFL))
+  A general-purpose utility library developed with C++23 and built using xmake. It supports Windows, Linux, and macOS, with both shared and static build configurations, aiming to simplify cross-platform development through reusable functionality.
+- **sf_test**([Repository](https://github.com/ScriptForge6/sf_test))
+  An xmake-based testing utility plugin for GoogleTest. It provides test listing, target selection, name filtering, colored output, and JSON/XML test report generation, making everyday GoogleTest workflows more convenient.
 
 - **Scriptforge** ([Repository](https://github.com/ScriptForge6/Scriptforge-xmake)[Repository(old)](https://github.com/ScriptForge6/Scriptforge))  
 A general-purpose utility library built on C++23, encapsulating commonly used functions to accelerate daily development.
