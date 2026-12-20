@@ -1,0 +1,57 @@
+\documentclass{article}
+
+% Page layout
+\usepackage[a4paper, margin=2cm]{geometry}
+
+% Colors
+\usepackage{xcolor}
+
+% Header and footer
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyfoot[C]{\thepage}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\thepage}
+}
+
+% Lists and numbering
+\usepackage{enumitem}
+
+% Line spacing
+\usepackage{setspace}
+\setstretch{1.15}
+
+% Hyperlinks and PDF bookmarks
+\usepackage[hidelinks]{hyperref}
+\usepackage{bookmark}
+
+% Self Defined Commands
+\newcommand{\defanchor}[2]{%
+  \raisebox{\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}#2}
+
+\hypersetup{
+    unicode=true,
+    bookmarks=true,
+    bookmarksnumbered=true,
+    bookmarksopen=true,
+    bookmarksopenlevel=2
+}
+
+\title{
+    Trademark and Brand Notice\\
+    \large TERMS AND CONDITIONS FOR USE OF BRAND ASSETS
+}
+\author{ScriptForge}
+\date{Version 0.1(draft)}
+
+\begin{document}
+
+\maketitle
+\newpage
+
+\input{en/main.tex}
+
+\end{document}

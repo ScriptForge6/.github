@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Latex intermediate files
+*.aux
+*.log
+*.synctex.gz
