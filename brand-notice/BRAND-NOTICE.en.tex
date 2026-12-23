@@ -8,6 +8,7 @@
 
 % Header and footer
 \usepackage{fancyhdr}
+\usepackage{lastpage}
 
 \pagestyle{fancy}
 \fancyfoot[C]{\thepage}
@@ -16,6 +17,14 @@
     \fancyhf{}
     \fancyfoot[C]{\thepage}
 }
+
+\fancyhf{}
+\fancyhead[L]{\small Trademark and Brand Notice}
+\fancyhead[R]{\small ScriptForge}
+\fancyfoot[L]{\small Version 1.0}
+\fancyfoot[R]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
 
 % Lists and numbering
 \usepackage{enumitem}
@@ -45,7 +54,7 @@
     \large TERMS AND CONDITIONS FOR USE OF BRAND ASSETS
 }
 \author{ScriptForge}
-\date{Version 0.1(draft)}
+\date{Version 1.0}
 
 \begin{document}
 
