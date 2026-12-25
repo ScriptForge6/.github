@@ -1,0 +1,48 @@
+% Compile with XeLaTeX (twice)
+\documentclass[UTF8]{ctexart}
+
+\usepackage[a4paper, margin=2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{enumitem}
+\usepackage{setspace}
+\setstretch{1.15}
+\usepackage[hidelinks]{hyperref}
+\usepackage{bookmark}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 商标与品牌声明}
+\fancyhead[R]{\small ScriptForge}
+\fancyfoot[L]{\small 版本 1.1}
+\fancyfoot[R]{\small 第~\thepage~页，共~\pageref{LastPage}~页}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}}
+
+\ctexset{section/format=\Large\bfseries\raggedright}
+
+\newcommand{\defanchor}[2]{%
+  \raisebox{\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}#2}
+
+% Defined terms
+\newcommand{\SF}{\hyperlink{def:scriptforge}{\texttt{ScriptForge}}}
+\newcommand{\BA}{\hyperlink{def:brand-assets}{\texttt{品牌资产}}}
+\newcommand{\BN}{\hyperlink{def:brand-notice}{\texttt{品牌声明}}}
+\newcommand{\OW}{\hyperlink{def:owner}{\texttt{所有者}}}
+\newcommand{\OP}{\hyperlink{def:owner-projects}{\texttt{所有者项目}}}
+\newcommand{\DP}{\hyperlink{def:derivative-projects}{\texttt{衍生项目}}}
+\newcommand{\YOU}{\hyperlink{def:you}{\texttt{您}}}
+
+\hypersetup{bookmarksnumbered=true, bookmarksopen=true, bookmarksopenlevel=2}
+
+\title{商标与品牌声明\\ \large 品牌资产使用条款与条件}
+\author{ScriptForge}
+\date{版本 1.1}
+
+\begin{document}
+\maketitle
+\newpage
+\input{zh/main.tex}
+\end{document}
